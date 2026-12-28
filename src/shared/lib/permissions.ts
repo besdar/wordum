@@ -3,10 +3,8 @@ import {Permission, PermissionsAndroid, Platform} from 'react-native';
 export const askForPermission = async (permission: Permission) => {
   if (
     Number(Platform.Version) >= 33 &&
-    [
-      PermissionsAndroid.PERMISSIONS.WRITE_EXTERNAL_STORAGE,
-      PermissionsAndroid.PERMISSIONS.READ_EXTERNAL_STORAGE,
-    ].includes(permission)
+    (permission === PermissionsAndroid.PERMISSIONS.WRITE_EXTERNAL_STORAGE ||
+      permission === PermissionsAndroid.PERMISSIONS.READ_EXTERNAL_STORAGE)
   ) {
     return true;
   }

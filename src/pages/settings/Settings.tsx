@@ -63,11 +63,13 @@ export const Settings = () => {
       </Details>
       <Button
         mode="contained"
-        onPress={handleSubmit(data =>
-          appSettings
-            .setSettings(data)
-            .then(() => showToastMessage(translate('settings_saved'))),
-        )}>
+        onPress={() =>
+          handleSubmit(data =>
+            appSettings
+              .setSettings(data)
+              .then(() => showToastMessage(translate('settings_saved'))),
+          )()
+        }>
         {translate('save')}
       </Button>
     </FormContainer>

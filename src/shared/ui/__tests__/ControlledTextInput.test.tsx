@@ -59,10 +59,9 @@ describe('ControlledTextInput', () => {
     await render(
       <MockWrapperProvider>
         <ControlledTextInput
-          {...register('testInput', {
-            required: 'This field is required',
-          })}
+          {...register('testInput')}
           control={control}
+          rules={{required: 'This field is required'}}
         />
       </MockWrapperProvider>,
     );

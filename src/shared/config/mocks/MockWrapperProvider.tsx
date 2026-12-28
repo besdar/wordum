@@ -40,7 +40,7 @@ export const MockFormProvider = ({
     <FormProvider {...methods}>
       {children}
       <Button
-        onPress={methods.handleSubmit(onSubmit)}
+        onPress={() => methods.handleSubmit(onSubmit)()}
         testID={SUBMIT_TEST_BUTTON}>
         Submit
       </Button>

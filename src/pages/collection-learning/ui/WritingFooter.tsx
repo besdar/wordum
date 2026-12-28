@@ -96,7 +96,7 @@ export const WritingFooter = ({
         label={`${translate('write_in')} ${LANGUAGE_FLAGS[learningLanguage]}`}
         name="answer"
         control={control}
-        onSubmitEditing={submitAnswer}
+        onSubmitEditing={() => submitAnswer()}
         rules={{required: true}}
         autoComplete="off"
         autoCapitalize="none"
@@ -105,7 +105,7 @@ export const WritingFooter = ({
         accessibilityLabel={translate('proceed')}
         icon="check"
         mode="contained"
-        onPress={submitAnswer}
+        onPress={() => submitAnswer()}
       />
     </Grid>
   );

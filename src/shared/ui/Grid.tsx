@@ -1,12 +1,5 @@
 import React from 'react';
-import {
-  View,
-  StyleSheet,
-  FlexAlignType,
-  FlexStyle,
-  StyleProp,
-  ViewStyle,
-} from 'react-native';
+import {View, StyleSheet, StyleProp, ViewStyle} from 'react-native';
 import {Surface} from 'react-native-paper';
 
 const styles = StyleSheet.create({
@@ -22,19 +15,19 @@ const styles = StyleSheet.create({
 type Props = {
   children: React.ReactNode;
   fillAwailableSpace?: boolean;
-  alignItems?: FlexAlignType;
-  justifyContent?: FlexStyle['justifyContent'];
-  direction?: FlexStyle['flexDirection'];
+  alignItems?: ViewStyle['alignItems'];
+  justifyContent?: ViewStyle['justifyContent'];
+  direction?: ViewStyle['flexDirection'];
   rowGap?: number;
   gap?: number;
   columnGap?: number;
   padding?: number;
-  flexBasis?: FlexStyle['flexBasis'];
+  flexBasis?: ViewStyle['flexBasis'];
   style?: StyleProp<ViewStyle>;
   wrap?: boolean;
   surfaceProps?: Omit<
     React.ComponentProps<typeof Surface>,
-    'children' | 'style'
+    'children' | 'style' | 'ref'
   > & {style?: StyleProp<ViewStyle>};
 };
 

@@ -3,6 +3,7 @@ import {
   CollectionFormFields,
   TranslationResponse,
 } from '../../../shared/model/collection';
+import {ReversoResponse} from '../api/reverso';
 
 export const convertReversoResponse = (
   translationResponse: ReversoResponse,

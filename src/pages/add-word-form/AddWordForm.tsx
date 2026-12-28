@@ -89,15 +89,19 @@ export const AddWordForm = ({
       />
       <Button
         mode="outlined"
-        onPress={handleSubmit(onValid =>
-          addWordToCollection(collection, {
-            value: onValid.word.trim(),
-            examples: onValid.examples.trim(),
-            translation: onValid.translation.trim(),
-          })
-            .then(() => reset())
-            .catch(() => showToastMessage(translate('error_saving_your_card'))),
-        )}>
+        onPress={() =>
+          handleSubmit(onValid =>
+            addWordToCollection(collection, {
+              value: onValid.word.trim(),
+              examples: onValid.examples.trim(),
+              translation: onValid.translation.trim(),
+            })
+              .then(() => reset())
+              .catch(() =>
+                showToastMessage(translate('error_saving_your_card')),
+              ),
+          )()
+        }>
         {translate('add_word_to_this_collection')}
       </Button>
     </FormContainer>

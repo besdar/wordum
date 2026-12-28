@@ -1,10 +1,10 @@
 import React from 'react';
-import {FlexAlignType, FlexStyle, StyleSheet} from 'react-native';
+import {StyleSheet, ViewStyle} from 'react-native';
 import {Surface} from 'react-native-paper';
 import {CollectionColumns} from '../../../shared/ui/responsive';
 import {useAppTheme} from '../../../shared/ui/theme';
 
-const flexBasisByColumns: Record<CollectionColumns, FlexStyle['flexBasis']> = {
+const flexBasisByColumns: Record<CollectionColumns, ViewStyle['flexBasis']> = {
   2: '45%',
   3: '30%',
   4: '22%',
@@ -21,9 +21,9 @@ const styles = StyleSheet.create({
 
 type Props = {
   children: React.ReactNode;
-  alignItems?: FlexAlignType;
-  justifyContent?: FlexStyle['justifyContent'];
-  flexDirection?: FlexStyle['flexDirection'];
+  alignItems?: ViewStyle['alignItems'];
+  justifyContent?: ViewStyle['justifyContent'];
+  flexDirection?: ViewStyle['flexDirection'];
   collectionColumns: CollectionColumns;
 };
 

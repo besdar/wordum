@@ -32,20 +32,22 @@ export const FileToCollectionImportForm = ({navigation}: Props) => {
       />
       <Button
         mode="contained"
-        onPress={handleSubmit(({version}) =>
-          importCollectionFromFile(version)
-            .then(() =>
-              navigation
-                .getParent<NativeStackNavigationProp<PagesStackProps>>()
-                ?.popToTop(),
-            )
-            .catch(() =>
-              showToastMessage(
-                translate('something_went_wrong'),
-                ToastAndroid.LONG,
+        onPress={() =>
+          handleSubmit(({version}) =>
+            importCollectionFromFile(version)
+              .then(() =>
+                navigation
+                  .getParent<NativeStackNavigationProp<PagesStackProps>>()
+                  ?.popToTop(),
+              )
+              .catch(() =>
+                showToastMessage(
+                  translate('something_went_wrong'),
+                  ToastAndroid.LONG,
+                ),
               ),
-            ),
-        )}>
+          )()
+        }>
         {translate('import')}
       </Button>
     </FormContainer>

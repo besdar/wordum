@@ -1,5 +1,3 @@
-import ReversoSupportedLanguagesLib from 'reverso-api/src/enums/languages';
-
 export enum GoogleSupportedLanguages {
   Afrikaans = 'af',
   Albanian = 'sq',
@@ -166,7 +164,6 @@ export const SupportedLanguagesToI18nMap: Record<
   [AppSupportedLanguages.CHINESE]: GoogleSupportedLanguages.Chinese,
 };
 
-export const ReversoSupportedLanguages = ReversoSupportedLanguagesLib;
 export const LANGUAGE_LIST = Object.entries(AppSupportedLanguages);
 export const LANGUAGE_FLAGS: Record<AppSupportedLanguages, string> = {
   english: '🇬🇧',

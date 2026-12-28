@@ -17,6 +17,11 @@
     },
     "web": {
       "bundler": "metro"
-    }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-localization",
+      "expo-sharing"
+    ]
   }
 }
